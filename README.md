@@ -1,5 +1,7 @@
 # WoW Forever Launch Party
 
+**▶ View the live site: [aurora-avery.github.io/AAvery_WEB101](https://aurora-avery.github.io/AAvery_WEB101/)**
+
 This is a web development portfolio project built for the CodePath WEB 101 program. It presents a fictional World of Warcraft: Forever launch LAN party, with event information and an interactive RSVP experience.
 
 ## Project Description
